@@ -42,7 +42,7 @@ sudo bash setup.sh
 > ⏱️ Estimated time: **15–30 minutes** depending on your internet speed.  
 > ✅ Safe to re-run — already installed tools are skipped automatically.
 
----
+-----------------------------------------------------------
 
 ## 🔍 RECON & OSINT TOOLS
 
@@ -109,7 +109,7 @@ sudo bash setup.sh
 | [SecretFinder](https://github.com/m4ll0k/SecretFinder) | Find API keys, secrets in JS | Git + pip |
 | [LinkFinder](https://github.com/GerbenJavado/LinkFinder) | Discover endpoints in JS files | Git + pip |
 
----
+-----------------------------------------------
 
 ## 🗂️ ENUMERATION TOOLS
 
